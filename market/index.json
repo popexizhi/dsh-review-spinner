@@ -32,7 +32,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/popexizhi/dsh-review-spinner",
-            "commit": "7185725a00c869804bb9bc2799c243e51ac0e6c7"
+            "commit": "fd620001bdf02aca128e838b96b36c64e6024e1b"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.4"
