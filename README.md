@@ -1,3 +1,5 @@
+English | [中文](README.zh.md) | [Esperanto](README.eo.md)
+
 # dsh-review-spinner
 
 While a DSH session runs a **review** subagent, that session's row in the left
@@ -41,7 +43,7 @@ git+https://github.com/popexizhi/dsh-review-spinner.git
 Pin an exact release when you want a reproducible install:
 
 ```
-git+https://github.com/popexizhi/dsh-review-spinner.git#e3ec5786dd4b7cf7ce55bd6fca8619701224d9df
+git+https://github.com/popexizhi/dsh-review-spinner.git#fd620001bdf02aca128e838b96b36c64e6024e1b
 ```
 
 **From a local directory** — copy this directory somewhere stable, then

@@ -2,22 +2,26 @@
   "format": 1,
   "title": {
     "en": "popexizhi's DSH plugins",
-    "zh": "popexizhi 的 DSH 插件"
+    "zh": "popexizhi 的 DSH 插件",
+    "eo": "Kromaĵoj de popexizhi por DSH"
   },
   "description": {
     "en": "Small DSH Web plugins maintained by popexizhi.",
-    "zh": "popexizhi 维护的一些 DSH Web 小插件。"
+    "zh": "popexizhi 维护的一些 DSH Web 小插件。",
+    "eo": "Malgrandaj kromaĵoj por la reta DSH-fenestro, prizorgataj de popexizhi."
   },
   "plugins": [
     {
       "name": "dsh-review-spinner",
       "title": {
         "en": "Review spinner color",
-        "zh": "复核中高亮"
+        "zh": "复核中高亮",
+        "eo": "Koloro de la revizia cirklo"
       },
       "description": {
         "en": "Turns a sidebar session row deep plum while that session runs a review subagent.",
-        "zh": "会话在跑复核子代理时，把左侧列表该行变成深紫红，一眼可见。"
+        "zh": "会话在跑复核子代理时，把左侧列表该行变成深紫红，一眼可见。",
+        "eo": "La vico de sesio iĝas malhelprunpurpura dum tiu sesio ruligas revizian subaganton."
       },
       "icon": "icons/dsh-review-spinner.svg",
       "author": "popexizhi",
