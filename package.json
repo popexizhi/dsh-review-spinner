@@ -1,0 +1,52 @@
+{
+  "name": "dsh-review-spinner",
+  "version": "0.1.0",
+  "description": "Turns a session row in the DSH sidebar deep plum while that session runs a review subagent.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "popexizhi",
+  "homepage": "https://github.com/popexizhi/dsh-review-spinner#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/popexizhi/dsh-review-spinner.git"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "sidebar",
+    "subagent",
+    "review"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.4"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "popexizhi's DSH plugins",
+    "zh": "popexizhi 的 DSH 插件"
+  },
+  "description": {
+    "en": "Small DSH Web plugins maintained by popexizhi.",
+    "zh": "popexizhi 维护的一些 DSH Web 小插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-review-spinner",
+      "title": {
+        "en": "Review spinner color",
+        "zh": "复核中高亮"
+      },
+      "description": {
+        "en": "Turns a sidebar session row deep plum while that session runs a review subagent.",
+        "zh": "会话在跑复核子代理时，把左侧列表该行变成深紫红，一眼可见。"
+      },
+      "icon": "icons/dsh-review-spinner.svg",
+      "author": "popexizhi",
+      "homepage": "https://github.com/popexizhi/dsh-review-spinner#readme",
+      "repository": {
+        "url": "https://github.com/popexizhi/dsh-review-spinner"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796978401,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/popexizhi/dsh-review-spinner",
+            "commit": "7185725a00c869804bb9bc2799c243e51ac0e6c7"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}

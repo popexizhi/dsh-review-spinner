@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Review spinner color",
+    "description": "Turns the spinning status circle of a session in the left sidebar deep plum while that session runs a review subagent (a subagent whose name contains \"review\" or whose description contains \"复核\"). Other sessions and other loading spinners keep their normal color. Turn the plugin off in Plugins to restore the default row color."
+  }
+}
