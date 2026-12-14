@@ -31,10 +31,10 @@ https://raw.githubusercontent.com/popexizhi/dsh-review-spinner/main/market/index
 git+https://github.com/popexizhi/dsh-review-spinner.git
 ```
 
-需要可复现安装时，固定到某个发布提交：
+需要可复现安装时，把 `<commit>` 换成仓库历史里的 40 位提交号（Discover 列表里每个版本已经钉好对应提交）：
 
 ```
-git+https://github.com/popexizhi/dsh-review-spinner.git#fd620001bdf02aca128e838b96b36c64e6024e1b
+git+https://github.com/popexizhi/dsh-review-spinner.git#<commit>
 ```
 
 **从本地目录安装** —— 把这个目录复制到固定位置，然后 **Plugins → Add plugin** 选择该目录。
@@ -51,7 +51,7 @@ git+https://github.com/popexizhi/dsh-review-spinner.git#fd620001bdf02aca128e838b
 
 ## 实现方式
 
-- 客户端（React）侧：一个 Client 入口往侧栏的 `sidebar.session.row.trailing` 插槽注册一个不可见标记，只对「当前有复核子代理在跑」的行生效。子代理信息来自会话列表的 `subagentCatalog` 投影和共享的会话状态 hook。
+- 前端（React）侧：一个 Client 入口往侧栏的 `sidebar.session.row.trailing` 插槽注册一个不可见标记，只对「当前有复核子代理在跑」的行生效。子代理信息来自会话列表的 `subagentCatalog` 投影和共享的会话状态 hook。
 - 样式侧：该标记带两条作用域 CSS。一条把该行里宿主自己的 `svg[data-state="ongoing"]` 改色（颜色、16px 尺寸、3.2 线宽、更清晰的底环）；另一条用 `box-shadow` 在行首画一条 3px 竖条。两者都用 `:has([data-dsh-review-active])` 限定，所以其它行、其它转圈都不受影响。
 
 没有改动 DSH 本体 —— 插件只用了公开的 Client 插槽 API 和文档里的主题变量。

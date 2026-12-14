@@ -31,10 +31,11 @@ https://raw.githubusercontent.com/popexizhi/dsh-review-spinner/main/market/index
 git+https://github.com/popexizhi/dsh-review-spinner.git
 ```
 
-Por ripetebla instalo, fiksu difinitan eldonon:
+Por ripetebla instalo, anstataŭigu `<commit>` per plena 40-signa komito el la historio
+(la Discover-listo jam fiksas unu por ĉiu versio):
 
 ```
-git+https://github.com/popexizhi/dsh-review-spinner.git#fd620001bdf02aca128e838b96b36c64e6024e1b
+git+https://github.com/popexizhi/dsh-review-spinner.git#<commit>
 ```
 
 **El loka dosierujo** — kopiu ĉi tiun dosierujon al stabila loko, poste **Plugins → Add plugin** → elektu la dosierujon.

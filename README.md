@@ -40,10 +40,12 @@ https://raw.githubusercontent.com/popexizhi/dsh-review-spinner/main/market/index
 git+https://github.com/popexizhi/dsh-review-spinner.git
 ```
 
-Pin an exact release when you want a reproducible install:
+Pin an exact release when you want a reproducible install: replace `<commit>` with a
+full 40-character commit from the repository history (the Discover listing already pins
+one per version):
 
 ```
-git+https://github.com/popexizhi/dsh-review-spinner.git#fd620001bdf02aca128e838b96b36c64e6024e1b
+git+https://github.com/popexizhi/dsh-review-spinner.git#<commit>
 ```
 
 **From a local directory** — copy this directory somewhere stable, then
